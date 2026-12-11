@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Francesca Anderson | Marketing, Content, and Events</title>
+<meta name="description" content="Francesca Anderson is a Missoula-based marketer who makes community video, social content, and events.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,700;1,6..96,400&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#FBF6D9;--ink:#2E1A14;--blue:#7A1630;--pink:#C8393A;--lav:#DDE58A;--olive:#6A6B28;--orange:#D9742B;--mute:#6a5a46;
+--serif:'Bodoni Moda','Didot',Georgia,serif;--sans:'Instrument Sans',system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 var(--sans)}
+img{max-width:100%;display:block}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+[hidden]{display:none!important}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+/* masthead */
+.mast{border-bottom:2px solid var(--blue);padding:28px 0 0;text-align:center}
+.logo{font:400 clamp(2.4rem,7vw,4.6rem)/1 var(--serif);letter-spacing:.04em;color:var(--blue);text-decoration:none;display:inline-block}
+.tag{margin:.6rem 0 1.2rem;color:var(--mute);font-size:.95rem}
+nav{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;border-top:1px solid var(--ink);padding:.8rem 0}
+nav a{color:#fff;text-decoration:none;font-weight:600;padding:.45rem 1.4rem;border-radius:999px;background:var(--blue);border:2px solid transparent}
+nav a:nth-child(2){background:var(--pink)}nav a:nth-child(3){background:var(--orange)}nav a:nth-child(4){background:var(--olive)}
+nav a:hover,nav a[aria-current=page]{border-color:var(--ink);box-shadow:0 3px 0 var(--ink)}
+
+/* home */
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:56px;padding:56px 0 40px;align-items:end}
+figure{margin:0}
+figcaption{font-size:.85rem;color:var(--mute);margin-top:.6rem}
+.hero img{aspect-ratio:3/4;object-fit:cover;object-position:50% 30%;width:100%}
+h1{font:400 clamp(2.4rem,5.4vw,4.3rem)/1.05 var(--serif);margin:0 0 1.2rem}
+.lede{font-size:1.2rem;max-width:34ch}
+.btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:1.6rem}
+.btn{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;font-weight:600;padding:.75rem 1.4rem;border:2px solid var(--blue)}
+.btn.alt{background:transparent;color:var(--blue)}
+.btn:hover{background:var(--pink);border-color:var(--pink);color:#fff}
+.do{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;border-top:1px solid var(--ink);padding:36px 0}
+h2{font:400 1.7rem/1.15 var(--serif);margin:0 0 .6rem}
+.do p{margin:0;color:#4a3426}
+.pull{font:italic 400 clamp(1.5rem,3vw,2.2rem)/1.3 var(--serif);color:var(--blue);margin:0;max-width:26ch}
+.feature{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:48px;padding:24px 0 56px;align-items:center}
+.feature img{width:100%}
+.off{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,6fr);gap:48px;align-items:center;padding:0 0 64px}
+.foot{background:var(--olive);color:#fff;padding:28px 0;text-align:center}
+.foot a{color:#fff}
+.foot p{margin:.2rem 0}
+
+/* creative */
+.page-h{padding:48px 0 8px}
+.page-h h1{margin-bottom:.4rem}
+.grp{margin:44px 0 0}
+.grp h2{border-bottom:2px solid var(--ink);padding-bottom:.4rem}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:22px;padding:24px 4px}
+.tile{display:flex;flex-direction:column;justify-content:space-between;min-height:150px;padding:18px;text-decoration:none;color:var(--ink);border:2px solid var(--ink);background:#fff;font:400 1.35rem/1.2 var(--serif);transition:transform .15s}
+.tile small{font:600 .85rem var(--sans);text-decoration:underline}
+.tile:nth-child(4n+1){background:var(--olive);color:#fff;border-color:var(--olive);transform:rotate(-1.5deg)}
+.tile:nth-child(4n+2){background:var(--lav);transform:rotate(1deg)}
+.tile:nth-child(4n+3){background:var(--pink);color:#fff;border-color:var(--pink);transform:rotate(1.5deg)}
+.tile:nth-child(4n){transform:rotate(-1deg);background:#F0C94F}
+.tile:hover{transform:rotate(0) translateY(-6px)}
+
+/* contact */
+.contact{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr);gap:56px;padding:48px 0 72px}
+form{display:grid;gap:18px}
+label{font-weight:600;display:grid;gap:6px}
+input,textarea{font:inherit;padding:.7rem .8rem;border:2px solid var(--ink);background:#fff;border-radius:0}
+textarea{min-height:150px}
+button.btn{cursor:pointer;font:inherit;font-weight:600;justify-self:start}
+#sent{color:var(--blue);font-weight:600;margin:0}
+
+/* 2000s resume */
+.y2k{font:12px/1.5 Verdana,Tahoma,sans-serif;color:#000;background:#fffdf0;border:3px outset #b9b07a;margin:40px auto 56px;max-width:960px}
+.y2k a{color:#7A1630}
+.y2k-top{background:linear-gradient(#8a8b3a,#6A6B28 55%,#505119);color:#fff;padding:10px 14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;border-bottom:2px solid #000}
+.y2k-top b{font:700 22px Georgia,serif;letter-spacing:1px}
+.y2k-top span{align-self:end;font-size:11px}
+.y2k-body{display:grid;grid-template-columns:170px 1fr}
+.y2k-side{background:var(--lav);border-right:1px solid #000;padding:12px}
+.y2k-side h3{margin:0 0 6px;font:700 11px Verdana;background:#fff;border:1px solid #000;padding:2px 5px}
+.y2k-side a{display:block;padding:3px 4px;text-decoration:none;border-bottom:1px dotted #777}
+.y2k-side a:hover{background:#fff}
+.y2k-side p{font-size:11px;margin:14px 0 0}
+.y2k-main{padding:14px}
+.box{border:1px solid #000;margin:0 0 14px;background:#fff}
+.box>h3{margin:0;padding:3px 8px;background:linear-gradient(#fbf6d9,#dde58a);border-bottom:1px solid #000;font:700 12px Verdana}
+.box>div{padding:8px 10px}
+.box ul{margin:4px 0 8px;padding-left:18px}
+.box li{margin:2px 0}
+.y2k em{color:#555}
+.job{margin:0 0 10px}
+.job b{color:#7A1630}
+.edu{display:flex;gap:12px;align-items:flex-start}
+.edu img{width:96px;border:2px outset #ccc;flex:none}
+.skills span{display:inline-block;background:#fbf6d9;border:1px solid #a9a24f;padding:1px 6px;margin:2px 3px 2px 0}
+.blink{color:var(--pink);font-weight:700}
+
+@media(max-width:760px){
+ .hero,.feature,.off,.contact,.do{grid-template-columns:1fr;gap:28px}
+ .hero{padding-top:32px}
+ .y2k-body{grid-template-columns:1fr}
+ .y2k-side{border-right:0;border-bottom:1px solid #000}
+}
+@media(prefers-reduced-motion:reduce){.tile{transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="mast">
+ <div class="wrap">
+  <a class="logo" href="#home">Francesca Anderson</a>
+  <p class="tag">Your monthly dose of marketing, content, and events, straight from Missoula, Montana. Class of December 2026.</p>
+  <nav aria-label="Main">
+   <a href="#home">The Scoop</a><a href="#resume">Resume</a><a href="#creative">Must-See Work</a><a href="#contact">Say Hi</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<!-- OVERVIEW -->
+<section id="home" class="wrap">
+ <div class="hero">
+  <figure>
+   <img src="images/headshot.jpg" alt="Francesca in a pink University of Montana graduation stole, standing in front of a snowy mountain canyon" width="900" height="1600">
+   <figcaption>Blodgett Canyon in Hamilton, Montana, my favorite lookout.</figcaption>
+  </figure>
+  <div>
+   <h1>I make people want to go downtown.</h1>
+   <p class="lede">Hi, I’m Francesca! I’m a marketing grad who turns small-business stories into video you’ll actually watch, and community events into content you’ll actually show up for.</p>
+   <div class="btns"><a class="btn" href="#creative">Check out my work</a><a class="btn alt" href="#resume">Peek at my resume</a></div>
+  </div>
+ </div>
+
+ <div class="do">
+  <div><h2>Lights, camera, content</h2><p>I plan, film, edit, and publish short-form video for the Downtown Missoula Partnership. My organic content has earned 1.1M+ views and reached 390k+ accounts. I have an eye for creativity and strategy.</p></div>
+  <div><h2>The main event</h2><p>I helped run <a href="https://www.missouladowntown.com/out-to-lunch/">Out To Lunch</a> every Wednesday and <a href="https://www.missouladowntown.com/downtown-tonight/">Downtown Tonight</a> every Thursday in the summer, coordinating vendors and the public. I also helped with social media marketing strategy for the <a href="https://www.missouladowntown.com/river-city-roots-festival/">River City Roots Festival</a> and ran its social media page both years.</p></div>
+  <div><h2>Local love</h2><p>I coordinated All Day Activities for <a href="https://www.missouladowntown.com/holidays-on-higgins/">Holidays on Higgins</a> two years in a row, with outreach to 30+ local businesses.</p></div>
+ </div>
+
+ <div class="feature">
+  <figure>
+   <img src="images/festival.jpg" alt="The River City Roots Festival team waving from the stage at night" width="1600" height="1200" loading="lazy">
+   <figcaption>The River City Roots Festival team on stage at Caras Park.</figcaption>
+  </figure>
+  <div>
+   <p class="pull">Good marketing feels like a friend saying, “you have to see this.”</p>
+   <p>I helped coordinate local artists for the River City Roots Festival art show, created social content for it, and served on the Holidays on Higgins and River City Roots committees for the last two years.</p>
+  </div>
+ </div>
+
+ <div class="off">
+  <figure>
+   <img src="images/fishing.jpg" alt="Francesca holding a fish on a boat while a golden retriever sniffs it" width="375" height="500" loading="lazy">
+  </figure>
+  <div>
+   <h2>Behind the scenes</h2>
+   <p>When I’m not filming or planning events, I’m crafting, fishing, or thrifting. Obsessed with all three!</p>
+   <p>I’m based in Missoula and open to roles in Portland, Seattle, and Boston.</p>
+   <p><a href="#contact">Say hi!</a></p>
+  </div>
+ </div>
+</section>
+
+<!-- RESUME (2000s layout) -->
+<section id="resume" class="wrap" hidden>
+ <div class="y2k">
+  <div class="y2k-top"><b>francesca anderson . com</b><span>resume | last updated December 2026</span></div>
+  <div class="y2k-body">
+   <aside class="y2k-side">
+    <h3>the channels</h3>
+    <a href="#resume" data-jump="r-sum">summary</a>
+    <a href="#resume" data-jump="r-skills">skills</a>
+    <a href="#resume" data-jump="r-edu">education</a>
+    <a href="#resume" data-jump="r-exp">experience</a>
+    <a href="#resume" data-jump="r-lead">leadership</a>
+    <h3 style="margin-top:14px">get the file</h3>
+    <a href="Francesca_Anderson_Resume.pdf" download>download PDF</a>
+    <p>Best viewed in any browser. <span class="blink">Hire me!</span></p>
+   </aside>
+   <div class="y2k-main">
+    <div class="box" id="r-sum"><h3>This month in Francesca</h3><div>Creative, collaborative marketing grad from the University of Montana with hands-on experience in digital content marketing, social media, video production, and performance tracking. The longest-serving marketing and events intern at the Downtown Missoula Partnership, creating community-focused video that drives engagement and builds relationships with downtown businesses.</div></div>
+
+    <div class="box" id="r-skills"><h3>Skills</h3><div class="skills"><span>Social media</span><span>Organic content creation</span><span>Video production</span><span>Event management</span><span>Event coordination</span><span>Audience engagement</span><span>Meta Business Suite</span><span>Canva</span><span>Solve CRM</span><span>Microsoft Excel</span><span>Spanish (fluent)</span></div></div>
+
+    <div class="box" id="r-edu"><h3>Education</h3><div class="edu">
+     <img src="images/abroad.jpg" alt="Francesca at a seaside table in Wales" width="96" height="108" loading="lazy">
+     <div><b>B.S. Business Administration: Marketing</b>, University of Montana<br><em>Missoula, MT | December 2026</em><br>Dean’s List, Spring 2025<br><br><b>Study abroad</b>, Aberystwyth University<br><em>Aberystwyth, Wales | January 2026 to June 2026</em></div></div></div>
+
+    <div class="box" id="r-exp"><h3>Professional experience</h3><div>
+     <div class="job"><b>Marketing and Events Intern</b>, Downtown Missoula Partnership<br><em>Missoula, MT | August 2025 to present</em>
+      <ul>
+       <li>Create organic social media content that has generated 1.1M+ total views and reached 390k+ accounts.</li>
+       <li>Launched the Member Spotlight video series after finding static member posts underperformed, lifting average engagement per video.</li>
+       <li>Own the series end to end: select members with a random-number-generator system, handle outreach, write interview scripts, and film, edit, and publish each video.</li>
+       <li>Build relationships with downtown business owners through on-site filming and represent DMP at networking events.</li>
+       <li>Help run Out To Lunch and Downtown Tonight, coordinating with vendors and the public.</li>
+       <li>Wrote the onboarding guideline for future interns.</li>
+       <li>Process gift card sales in Card Spot, manage data in Solve CRM, and provide front desk customer service.</li>
+      </ul></div>
+     <div class="job"><b>Front of House Staff</b>, Notorious PIG<br><em>Missoula, MT | May 2025 to present</em>
+      <ul><li>Deliver friendly, efficient service to a high volume of guests per shift, handling requests and resolving issues calmly during peak hours.</li></ul></div>
+     <div class="job"><b>Barista</b>, Market on Front<br><em>Missoula, MT | October 2024 to May 2025</em>
+      <ul><li>Crafted drinks quickly and accurately during busy service while keeping the bar organized.</li><li>Trained new employees on coffee bar operations and customer service standards.</li><li>Entered and managed orders using Toast POS.</li></ul></div>
+    </div></div>
+
+    <div class="box" id="r-lead"><h3>Leadership and additional experience</h3><div><ul>
+     <li><b>Holidays on Higgins Day Activities Coordinator</b>, 2025 to 2026</li>
+     <li><b>Holidays on Higgins Committee Member</b>, 2025 to 2026</li>
+     <li><b>River City Roots Committee Member</b>, 2025 to 2026</li>
+     <li><b>Women in Business Club, Member</b>, Fall 2026 to present</li>
+     <li><b>Independent Content Creator</b>, Instagram (8M+ views) and Pinterest (120k monthly views)</li>
+    </ul></div></div>
+    <p style="text-align:center;font-size:11px;margin:0">Questions? <a href="#contact">Send me a message</a> or <a href="https://linkedin.com/in/francescaanderson112">find me on LinkedIn</a>.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- CREATIVE -->
+<section id="creative" class="wrap" hidden>
+ <div class="page-h">
+  <h1>Fresh off the reel</h1>
+  <p class="lede">My favorite reels, accounts, and projects, all planned, filmed, and edited by me. Tap a tile to check it out!</p>
+ </div>
+
+ <div class="grp"><h2>Downtown Missoula Partnership</h2><div class="tiles">
+  <a class="tile" href="https://www.instagram.com/reel/DeK6kbdByBL/">Campus Interview<small>Watch the reel</small></a>
+  <a class="tile" href="https://www.instagram.com/reel/DdMlHfyRfUq/">Campus Interview 2<small>Watch the reel</small></a>
+  <a class="tile" href="https://www.instagram.com/reel/DeIVtHvBwcz/">Stockmans Member Spotlight<small>Watch the reel</small></a>
+  <a class="tile" href="https://www.instagram.com/reel/DaoVDUwv1bM/">What’s New in Missoula<small>Watch the reel</small></a>
+  <a class="tile" href="https://www.instagram.com/reel/DcRO2fGBohf/">A Weekend Downtown Guide<small>Watch the reel</small></a>
+  <a class="tile" href="https://www.instagram.com/reel/DbosaeCPx3J/">Missoula Summer<small>Watch the reel</small></a>
+  <a class="tile" href="https://www.instagram.com/reel/DeSo8RRBHWR/">Fall Drinks<small>Watch the reel</small></a>
+  <a class="tile" href="https://www.instagram.com/reel/DcjZJ2xJUCe/">Welcome Grizzlies<small>Watch the reel</small></a>
+ </div></div>
+
+ <div class="grp"><h2>River City Roots Festival</h2><div class="tiles">
+  <a class="tile" href="https://www.missouladowntown.com/river-city-roots-festival/">River City Roots Festival<small>Visit the festival page</small></a>
+  <a class="tile" href="https://www.instagram.com/rivercity_roots_fest/">River City Roots on Instagram<small>Visit the account</small></a>
+ </div></div>
+
+ <div class="grp"><h2>MissouLoo</h2><div class="tiles">
+  <a class="tile" href="https://www.instagram.com/missouloo/">MissouLoo on Instagram<small>Visit the account</small></a>
+  <a class="tile" href="https://www.tiktok.com/@missouloo">MissouLoo on TikTok<small>Visit the account</small></a>
+ </div></div>
+
+ <div class="grp"><h2>Aberystwyth Business School</h2><div class="tiles">
+  <a class="tile" href="https://www.instagram.com/reel/DVJtBG-jKGG/">Student story<small>Watch the reel</small></a>
+  <a class="tile" href="https://www.instagram.com/reel/DV0-pVODS7w/">Interview<small>Watch the reel</small></a>
+ </div></div>
+
+ <div class="grp" style="margin-bottom:64px"><h2>Yurtsville Retreat</h2><div class="tiles">
+  <a class="tile" href="https://www.instagram.com/yurtsvillemt/">Instagram<small>Visit the account</small></a>
+  <a class="tile" href="https://www.pinterest.com/yurtsvilleMT/">Pinterest<small>Visit the boards</small></a>
+  <a class="tile" href="https://www.yurtsvillemt.com">Website<small>Visit the site</small></a>
+ </div></div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="wrap" hidden>
+ <div class="contact">
+  <div>
+   <h1>Let’s chat!</h1>
+   <p class="lede">I’m on the hunt for a marketing role starting in 2027 in Portland, Seattle, Boston, or Missoula. Slide into my inbox!</p>
+   <p>Email <a href="mailto:frannieanderson1@gmail.com">frannieanderson1@gmail.com</a><br>
+   <a href="https://linkedin.com/in/francescaanderson112">LinkedIn</a></p>
+  </div>
+  <form id="f">
+   <label>Your name<input name="name" required autocomplete="name"></label>
+   <label>Your email<input name="email" type="email" required autocomplete="email"></label>
+   <label>Your message<textarea name="message" required></textarea></label>
+   <button class="btn" type="submit">Send it my way!</button>
+   <p id="sent" role="status"></p>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer class="foot"><div class="wrap">
+ <p>Francesca Anderson, Missoula, Montana</p>
+ <p><a href="mailto:frannieanderson1@gmail.com">Email</a> | <a href="https://linkedin.com/in/francescaanderson112">LinkedIn</a></p>
+</div></footer>
+
+<script>
+const pages=['home','resume','creative','contact'];
+function show(){
+  let h=location.hash.slice(1);if(!pages.includes(h))h='home';
+  pages.forEach(p=>document.getElementById(p).hidden=p!==h);
+  document.querySelectorAll('nav a').forEach(a=>{
+    if(a.getAttribute('href')==='#'+h)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
+  });
+  window.scrollTo(0,0);
+}
+addEventListener('hashchange',show);show();
+document.querySelectorAll('[data-jump]').forEach(a=>a.addEventListener('click',e=>{
+  e.preventDefault();document.getElementById(a.dataset.jump).scrollIntoView({behavior:'smooth'});
+}));
+/* The form opens the visitor's email app with the message filled in.
+   To receive messages without that step, swap this for a Formspree form
+   (set the form's action to https://formspree.io/f/YOUR_ID and delete this handler). */
+document.getElementById('f').addEventListener('submit',e=>{
+  e.preventDefault();
+  const d=new FormData(e.target);
+  const body=d.get('message')+'\n\nFrom: '+d.get('name')+' ('+d.get('email')+')';
+  location.href='mailto:frannieanderson1@gmail.com?subject='+encodeURIComponent('Website message from '+d.get('name'))+'&body='+encodeURIComponent(body);
+  document.getElementById('sent').textContent='Your email app should open with your message ready to send.';
+});
+</script>
+</body>
+</html>
